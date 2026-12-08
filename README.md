@@ -60,6 +60,6 @@ Open `RealEstate_Price_Prediction.ipynb` in Colab or Jupyter, install MLflow (`p
 
 ## Credits
 
-Team project. Market intelligence dashboard, ROI analysis and the investor deck: Badr Ahmed and Hazem Mahmoud. Data cleaning, feature engineering and the Power BI market overview: Mahmoud Khamis and Ahmed Omar. Regression models, MLflow tracking, investment scoring and the Streamlit valuation tool: Rahaf Ehab and Rana Yasser.
+Team project by Badr Ahmed Taha, Hazem Mahmoud Abdelsalam, Mahmoud Khamis Bilal, Ahmed Amr Saleh Khalifa, Rahaf Ehab and Rana Yasser.
 
 A teammate's copy of the same project is at [Haz3m-m7hmoud/Real-Estate-Price-Prediction](https://github.com/Haz3m-m7hmoud/Real-Estate-Price-Prediction).
